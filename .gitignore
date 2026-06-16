@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Pytest
+.pytest_cache/
+
+# Corpus runtime files
+.corpus-state.json
+.corpus-changes.json
+.corpus-changes.log.json
